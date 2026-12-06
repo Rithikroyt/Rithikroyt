@@ -35,7 +35,7 @@ A two-agent n8n workflow extracts commitments, a reviewer agent verifies each on
 </td>
 <td width="50%" valign="top">
 
-### [CIS 515 Weekly Newsletter](https://github.com/Rithikroyt/CIS-515-Weekly-Yellowdig-Posts-Newsletter)
+### 🔒 CIS 515 Weekly Newsletter *(private repo)*
 **Weekly class discussion → a reviewed newsletter.**
 
 n8n workflows turn a week of Yellowdig activity into a newsletter. A reviewer approves it by email, then it's published to a Next.js site. Student data is kept out of the repo by design.
