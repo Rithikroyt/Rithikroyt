@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/rithik-roy-thati"><img src="https://img.shields.io/badge/LinkedIn-rithik--roy--thati-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:thatirithikroy@gmail.com"><img src="https://img.shields.io/badge/Email-thatirithikroy%40gmail.com-7c5cff?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Open_to-Full--time_roles_·_Jan_2027-22d3ee?style=flat-square" alt="Open to full-time roles from January 2027">
   <img src="https://img.shields.io/badge/Based_in-Arizona,_USA-1c2350?style=flat-square" alt="Based in Arizona">
