@@ -14,10 +14,32 @@
 I'm a graduate student at **Arizona State University** (graduating December 2026). I build **AI-powered workflows and the apps around them**: agents that pull structured work out of messy input, then deterministic checks and a human approval step before anything is acted on.
 
 - 🧠 **Focus:** AI automation, n8n agent workflows, business systems and integrations
-- 🛠️ **Recently:** Technical Lead on an ASU industry capstone, where I reviewed merge requests from 90 teammates
+- 🛠️ **Now:** Technical Lead (Experience & Integrations) on WALM OS, where I shipped a live Acumatica ERP billing integration and the platform's first real-robot connector
 - 🎯 **Looking for:** full-time roles in AI automation, business systems / integration, and data, starting January 2027
 
 ## 🚀 Featured projects
+
+### 🏆 WALM OS: Technical Lead, Experience & Integrations
+<sub>Open Interoperability Technology (OIT) · with the TWAIN Working Group and Arizona State University · Sep 2026 – present</sub>
+
+**A platform that connects robots from any brand to the business systems that service, lease and bill them.** I led the parts that face users and partners: the operations console, fleet analytics, and integrations with real robots and partner companies. I was also the team's technical contact for Acumatica ERP.
+
+- 💸 **Acumatica ERP billing:** led the integration from research to live release. Robot usage now becomes Acumatica invoices automatically, held for an accountant's review and never billed twice. I demoed it to Acumatica's solution-architecture team.
+- 🤖 **First real-robot connector:** built WALM's first connection to a real robot fleet (OpenRobOps, InOrbit), moving the platform from simulated to live data.
+- 🖥️ **Atlas operations console** (React, TypeScript): fleet KPIs, robot detail pages, service events, work orders with SLA countdowns, and partner integration screens.
+- 📊 **Fleet analytics API** (Python, FastAPI): the metrics behind every dashboard: availability, utilization, completed tasks, MTTR and charging cycles.
+- 🧠 **AI service workflow** (n8n): AI writes a repair brief from real evidence, and a dispatcher approves it before any action.
+- ☸️ **Deployment:** shipped every feature to a live Kubernetes cluster with Helm, with automated tests.
+
+<table><tr>
+<td align="center"><b>39</b><br><sub>merged changes</sub></td>
+<td align="center"><b>6</b><br><sub>repositories</sub></td>
+<td align="center"><b>~6,000</b><br><sub>lines of code</sub></td>
+<td align="center"><b>89</b><br><sub>automated tests</sub></td>
+<td align="center"><b>92</b><br><sub>teammate changes reviewed</sub></td>
+</tr></table>
+
+`Python` `FastAPI` `React` `TypeScript` `PostgreSQL` `Kubernetes` `Helm` `Docker` `Acumatica ERP` `Robotics APIs` `n8n` · *Code is hosted on the project's private GitLab*
 
 <table>
 <tr>
