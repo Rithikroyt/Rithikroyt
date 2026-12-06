@@ -72,6 +72,15 @@ Combines sales, CRM, campaign and engagement data into recommended actions, each
 </tr>
 </table>
 
+## 🤝 Team projects I've contributed to
+
+| Project | What it does | What I built |
+|---|---|---|
+| **[HomeLens AI](https://github.com/kjodhpur/HomeLensAI)** · [live](https://homelensai.vercel.app) | Turns customer review text into early-warning signals for home-service managers | The backend (risk logic, model loading, tests) and the Streamlit command-center front end |
+| **GrantI** · [live](https://granti-rouge.vercel.app) *(private repo)* | Ranks private foundations for a nonprofit using IRS Form 990-PF filings | The data pipeline for 2019–2026 filings, matching recipients to the IRS Business Master File, rule-based grant classification (no LLM), ranking and scoring, and the onboarding wizard |
+| **[Relay](https://github.com/devkb12/Relay)** · [live](https://relay-two-lovat.vercel.app) | An AI study assistant for coordinating group study sessions | The Next.js study room, scheduler, debrief, demo data, product tour, deployment setup and visual identity |
+| **[ForkTheSource: AI Evidence](https://github.com/CASI-IFH-Lab/ForkTheSource-AI-Evidence)** | Turns a paper or project report into a source-linked claim–evidence map and a human verification worklist | The R1 test corpus with golden labels, then the R2 evaluation harness and release gates |
+
 ## 🧰 Toolbox
 
 <p>
@@ -81,6 +90,8 @@ Combines sales, CRM, campaign and engagement data into recommended actions, each
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets">
